@@ -1,1 +1,2 @@
-print("refactor: move one semicolon; 214 files changed, behavior identical, review should be brief.")
+message = "refactor: tidy one import; 214 files changed, nothing else moved, please review quickly."
+print(message)
